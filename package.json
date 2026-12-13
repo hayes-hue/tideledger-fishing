@@ -1,0 +1,1 @@
+{"description":"Tideledger — a fishing game: three spots, a turning day, surging fish on a tension line, a creel, a tackle shop and a logbook. For the make.fun fishing game bounty.","license":"MIT","name":"tideledger-fishing","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
